@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Template Artikel — made.in</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/artikel.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">made.in</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="pendekatan.html">Pendekatan</a>
+        <a href="artikel.html" class="active">Artikel</a>
+        <a href="konsultasi.html" class="nav-cta">Konsultasi</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. FOTO FULL-WIDTH DENGAN SLIDESHOW + JUDUL, SUBJUDUL & KATEGORI DI DALAMNYA -->
+    <section class="article-full-hero reveal">
+      <div class="slideshow-wrapper full-bleed-slideshow" data-slideshow>
+        <div class="slides-track">
+          <div class="slide-item">
+            <div class="mockup-placeholder">Slide Utama 1 (Full Width)</div>
+          </div>
+          <div class="slide-item">
+            <div class="mockup-placeholder">Slide Utama 2 (Full Width)</div>
+          </div>
+          <div class="slide-item">
+            <div class="mockup-placeholder">Slide Utama 3 (Full Width)</div>
+          </div>
+        </div>
+
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <a href="artikel.html" class="hero-back-link">&lsaquo; Kembali ke Artikel</a>
+
+        <div class="hero-overlay-content">
+          <span class="hero-category">Kategori Proyek • Lokasi, Tahun</span>
+          <h1 class="hero-article-title">Judul Utama Artikel atau Karya</h1>
+          <p class="hero-article-subtitle">
+            Sub judul singkat yang merangkum inti cerita, konteks tapak, atau gagasan ruang utama.
+          </p>
+        </div>
+
+        <button type="button" class="slide-btn prev" aria-label="Gambar Sebelumnya">&lsaquo;</button>
+        <button type="button" class="slide-btn next" aria-label="Gambar Berikutnya">&rsaquo;</button>
+
+        <div class="slide-dots" aria-label="Navigasi Slide">
+          <button type="button" class="slide-dot active" aria-label="Slide 1"></button>
+          <button type="button" class="slide-dot" aria-label="Slide 2"></button>
+          <button type="button" class="slide-dot" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ALUR BERULANG: PARAGRAF NARASI + SINGLE / KOLASE GAMBAR (KOTAK TEGAS) -->
+    <article class="article-story-container">
+      <div class="story-text-block reveal">
+        <p>Paragraf narasi blok 1.</p>
+      </div>
+
+      <figure class="story-media-block reveal">
+        <div class="story-collage-2">
+          <div class="mockup-placeholder">Kolase 2 Foto — Kiri (4:3)</div>
+          <div class="mockup-placeholder">Kolase 2 Foto — Kanan (4:3)</div>
+        </div>
+        <figcaption class="media-caption">Keterangan kolase 2 gambar.</figcaption>
+      </figure>
+
+      <div class="story-text-block reveal">
+        <p>Paragraf narasi blok 2.</p>
+      </div>
+
+      <figure class="story-media-block reveal">
+        <div class="story-single-img">
+          <div class="mockup-placeholder">Single Gambar (16:10)</div>
+        </div>
+        <figcaption class="media-caption">Keterangan gambar tunggal.</figcaption>
+      </figure>
+
+      <div class="story-text-block reveal">
+        <p>Paragraf narasi blok 3.</p>
+      </div>
+
+      <figure class="story-media-block reveal">
+        <div class="story-collage-3">
+          <div class="mockup-placeholder">Kolase 3 Foto — Utama</div>
+          <div class="collage-stack">
+            <div class="mockup-placeholder">Kolase 3 Foto — Atas Kanan</div>
+            <div class="mockup-placeholder">Kolase 3 Foto — Bawah Kanan</div>
+          </div>
+        </div>
+        <figcaption class="media-caption">Keterangan kolase 3 gambar.</figcaption>
+      </figure>
+    </article>
+
+<!-- NAVIGASI INTERAKSI SEDERHANA -->
+    <div class="article-interaction-bar reveal" aria-label="Interaksi Artikel">
+      <div class="interaction-left">
+        <button type="button" class="like-pill-btn" data-appreciate-btn aria-pressed="false" aria-label="Sukai Artikel">
+          <span class="heart-icon" aria-hidden="true">&#9825;</span>
+          <span data-appreciate-count>0</span>
+        </button>
+
+        <button type="button" class="copy-pill-btn" data-copy-link-btn>
+          Salin Tautan
+        </button>
+      </div>
+
+      <a href="../konsultasi.html" class="consult-link-btn">Konsultasi &rsaquo;</a>
+    </div>
+
+    <!-- 3. REKOMENDASI ARTIKEL & PROJECT LAINNYA (THUMBNAIL MEMBULAT & PENUH) -->
+    <section class="related-section">
+      <div class="container">
+        <div class="related-header reveal">
+          <div>
+            <span class="card-tag">Baca & Eksplorasi Juga</span>
+            <h2 class="section-title">Artikel & Project Lainnya</h2>
+          </div>
+          <a href="artikel.html" class="btn-secondary">Lihat Semua Artikel &rsaquo;</a>
+        </div>
+
+        <div class="related-grid">
+          <a href="template-artikel.html" class="related-card reveal">
+            <div class="related-thumb">
+              <div class="mockup-placeholder">Thumbnail Rekomendasi 1</div>
+            </div>
+            <div class="related-body">
+              <span class="card-tag">Kategori</span>
+              <h3>Judul Artikel / Proyek Rekomendasi 1</h3>
+              <p>Ringkasan singkat artikel atau proyek terkait.</p>
+            </div>
+          </a>
+
+          <a href="template-artikel.html" class="related-card reveal">
+            <div class="related-thumb">
+              <div class="mockup-placeholder">Thumbnail Rekomendasi 2</div>
+            </div>
+            <div class="related-body">
+              <span class="card-tag">Kategori</span>
+              <h3>Judul Artikel / Proyek Rekomendasi 2</h3>
+              <p>Ringkasan singkat artikel atau proyek terkait.</p>
+            </div>
+          </a>
+
+          <a href="konsultasi.html" class="related-card reveal">
+            <div class="related-thumb">
+              <div class="mockup-placeholder">Thumbnail Konsultasi</div>
+            </div>
+            <div class="related-body">
+              <span class="card-tag">Konsultasi</span>
+              <h3>Mulai Diskusikan Rencana Ruang Anda</h3>
+              <p>Pelajari alur konsultasi awal dan cara memulai proyek bersama made.in.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 made.in. Hak cipta dilindungi.</span>
+        <div class="social-links">
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">Behance</a>
+          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/navigasi.js"></script>
+  <script src="js/slideshow.js"></script>
+</body>
+</html>
